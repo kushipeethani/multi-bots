@@ -1,0 +1,10 @@
+.diamond-wrapper {
+  position: absolute;
+  left: 4%;
+  top: 50%;
+  transform: translateY(-50%);   
+  opacity: 0.55;
+  animation: rotateDiamond 20s linear infinite; 
+  pointer-events: none;
+  z-index: 2;
+}

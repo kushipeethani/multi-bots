@@ -1,0 +1,46 @@
+.stars {
+  position: fixed;  
+  inset: 0;         
+  z-index: 0;
+  pointer-events: none;  
+  background:
+    radial-gradient(1px 1px at 10% 20%, #ffffff55 0%, transparent 100%),
+    radial-gradient(1px 1px at 30% 60%, #ffffff33 0%, transparent 100%),
+    radial-gradient(1px 1px at 50% 10%, #ffffff44 0%, transparent 100%),
+    radial-gradient(1px 1px at 70% 80%, #ffffff22 0%, transparent 100%),
+    radial-gradient(1px 1px at 90% 40%, #ffffff55 0%, transparent 100%),
+    radial-gradient(1px 1px at 15% 75%, #ffffff33 0%, transparent 100%),
+    radial-gradient(1px 1px at 80% 15%, #ffffff44 0%, transparent 100%),
+    radial-gradient(1px 1px at 45% 55%, #ffffff22 0%, transparent 100%),
+    radial-gradient(1px 1px at 25% 35%, #ffffff55 0%, transparent 100%),
+    radial-gradient(1px 1px at 65% 65%, #ffffff33 0%, transparent 100%);
+}
+
+.orb {
+  position: absolute;
+  width: 340px;
+  height: 340px;
+  top: 18%;
+  left: 50%;
+  transform: translateX(-50%);
+  border-radius: 50%;
+  background: radial-gradient(circle, #00e87655 0%, #00e87600 70%);
+  filter: blur(40px);
+  pointer-events: none;
+  animation: pulse 4s ease-in-out infinite;  
+  z-index: 1;
+}
+
+.scanlines {
+  position: fixed;
+  inset: 0;
+  z-index: 1;
+  background: repeating-linear-gradient(
+    to bottom,
+    transparent 0px,
+    transparent 3px,
+    #00000008 3px,  
+    #00000008 4px
+  );
+  pointer-events: none;
+}

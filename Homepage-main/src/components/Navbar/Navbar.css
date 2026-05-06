@@ -1,0 +1,55 @@
+.navbar {
+  position: fixed;       
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 50;            
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 18px 40px;
+  background: rgba(10, 15, 10, 0.85);  
+  backdrop-filter: blur(12px);          
+  border-bottom: 1px solid var(--color-border);
+}
+
+.navbar__logo-box {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.navbar__logo-icon {
+  width: 34px;
+  height: 34px;
+  background: var(--color-yellow);
+  border-radius: 3px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-display);
+  font-size: 18px;
+  color: var(--color-bg);
+  font-weight: bold;
+}
+
+.navbar__brand-label {
+  font-family: var(--font-mono);
+  font-size: 9px;
+  color: rgba(255, 255, 255, 0.4);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.navbar__brand-name {
+  font-family: var(--font-display);
+  font-size: 16px;
+  letter-spacing: 0.1em;
+}
+
+.navbar__version {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: rgba(255, 255, 255, 0.35);
+  letter-spacing: 0.1em;
+}

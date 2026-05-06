@@ -1,0 +1,102 @@
+.card {
+  position: relative;
+  flex: 1 1 340px;       
+  min-width: 280px;
+  max-width: 520px;
+  padding: 36px 32px;
+  background: rgba(255, 255, 255, 0.03);   
+  border: 1px solid var(--color-border);
+  border-radius: 4px;
+  overflow: hidden;       
+  cursor: pointer;
+
+  transition: transform 0.25s ease,
+              box-shadow 0.25s ease,
+              border-color 0.25s ease;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 0 30px rgba(0, 232, 118, 0.15);
+  border-color: var(--color-green);
+}
+
+.card__glow {
+  position: absolute;
+  top: -60px;
+  right: -60px;
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.card__badge {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  padding: 3px 10px;
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 0.12em;
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.card__icon-box {
+  width: 52px;
+  height: 52px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 28px;
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.card__title {
+  font-family: var(--font-display);
+  font-size: clamp(26px, 3vw, 34px);   
+  letter-spacing: 0.04em;
+  color: var(--color-white);
+  margin-bottom: 6px;
+}
+
+.card__subtitle {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 0.14em;
+  color: var(--color-green);
+  margin-bottom: 20px;
+  text-transform: uppercase;
+}
+
+.card__description {
+  font-size: 14px;
+  line-height: 1.7;
+  color: var(--color-text-dim);
+  margin-bottom: 32px;
+  font-weight: 300;
+}
+
+.card__btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: transparent;
+  border: none;
+  color: var(--color-green);
+  font-family: var(--font-display);
+  font-size: 18px;
+  letter-spacing: 0.1em;
+  cursor: pointer;
+  padding: 10px 20px;
+  border-radius: 3px;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.card:hover .card__btn {
+  background: var(--color-green);
+  color: var(--color-bg);
+}
